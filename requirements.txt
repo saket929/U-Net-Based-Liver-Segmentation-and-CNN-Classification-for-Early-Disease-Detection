@@ -1,0 +1,9 @@
+flask
+numpy
+scipy
+matplotlib
+pandas
+seaborn
+scikit-learn
+tensorflow
+groq
